@@ -1,0 +1,55 @@
+# IA progress: Euler angles, gimbal lock and quaternions
+
+**RQ:** Why does describing a rotation with Euler angles cause gimbal lock, and how does representing it with an axis and an angle, using quaternions, avoid it?
+
+**Student:** Marina · IB Math AA HL · Teacher: Mr Jake
+**Deadline:** all maths finished by 14 Dec (essay writing comes later)
+**Hard rules:** no matrices anywhere in the IA · AA HL tools only (complex numbers, vectors, trig identities, proof) plus quaternions · technology checks results, it never replaces a proof · `u` = unit rotation axis (never `k`)
+
+## Notation (keep consistent everywhere)
+- Hamilton quaternions: i² = j² = k² = ijk = −1
+- q = w + v, where w is real (the scalar part) and v = v₁i + v₂j + v₃k is pure (the vector part)
+- Product: (a, x)(b, y) = (ab − x·y, ay + bx + x×y)
+- Conjugate q̄ = w − v; for a unit quaternion q⁻¹ = q̄
+- Rotation quaternion: q = cos(θ/2) + sin(θ/2)u, where u is a unit vector and θ is the rotation angle
+- Euler angles: α about z, β about y, γ about x; q = q_z q_y q_x (x is applied first)
+- Write cross products in **component form**, not as a 3×3 determinant (because of the no-matrices rule)
+
+## Task tracker
+Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (a twin problem is still to be solved)
+
+| # | Task | Planned | Status | Date | What I can now explain |
+|---|------|---------|--------|------|------------------------|
+| 1 | Multiplication table of i, j, k | Dec 6 | in progress | Dec 6 | |
+| 2 | Non-commutativity: (1+i)(1+j) vs (1+j)(1+i) | Dec 6 | not started | | |
+| 3 | xy = −(x·y) + x×y for pure quaternions | Dec 6 | not started | | |
+| 4 | Conjugate, norm, inverse | Dec 6 | not started | | |
+| 5 | q_z q_y at β = 90° | Dec 6–7 | not started | | |
+| 6 | Full product q_z q_y q_x, compound angles | Dec 7 | not started | | |
+| 7 | Interpretation: (30°,30°) vs (0°,0°); β = −90° | Dec 7 | not started | | |
+| 8 | One-page outline for Mr Jake (Marina writes it) | Dec 7 | not started | | |
+| 9 | Derive Rodrigues' formula | Dec 8 | not started | | |
+| 10 | Sanity checks of Rodrigues | Dec 8 | not started | | |
+| 11 | q v q̄ = Rodrigues | Dec 9 | not started | | |
+| 12 | Why θ/2; q and −q; θ = 2π | Dec 9 | not started | | |
+| 13 | Numerical example: rotate i by 90° about z | Dec 9 | not started | | |
+| 14 | Code verification (ia/*.py) | Dec 10 | not started | | |
+| 15 | Blender demo and screenshots | Dec 11 | not started | | |
+| 16 | Insight: five bullet points answering the RQ | Dec 12 | not started | | |
+| 17 | Full audit from a blank page | Dec 12 | not started | | |
+| ext | Slerp vs Euler interpolation (cut first) | if time | not started | | |
+
+## Needs revisit (twin problems still to do)
+- (none yet)
+
+## Reflection notes for Criterion D (add as we go)
+- (none yet)
+
+## Sources to cite (add as we go)
+- (none yet)
+
+## AI-use log (for the acknowledgement)
+- Dec 6: Claude set up the task plan and progress file and checks my working. I attempt every task first.
+
+## Session log
+- **Dec 6, session 1.** Goal: build the quaternion toolkit (Tasks 1–4) and start Step 4 (Task 5).
