@@ -20,7 +20,8 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 
 | # | Task | Planned | Status | Date | What I can now explain |
 |---|------|---------|--------|------|------------------------|
-| 1 | Multiplication table of i, j, k | Dec 6 | in progress | Dec 6 | |
+| 0 | Recap: why multiplying by e^(iθ) rotates by θ; what i, j, k mean in quaternions | Dec 6 | in progress | Dec 6 | |
+| 1 | Multiplication table of i, j, k | Dec 6 | not started | | |
 | 2 | Non-commutativity: (1+i)(1+j) vs (1+j)(1+i) | Dec 6 | not started | | |
 | 3 | xy = −(x·y) + x×y for pure quaternions | Dec 6 | not started | | |
 | 4 | Conjugate, norm, inverse | Dec 6 | not started | | |
@@ -39,6 +40,10 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 | 17 | Full audit from a blank page | Dec 12 | not started | | |
 | ext | Slerp vs Euler interpolation (cut first) | if time | not started | | |
 
+## Self-assessment (Dec 6)
+- Complex numbers (rotation by e^(iθ)): not remembered, so Task 0 was added
+- Cross product from components: 4/5 · proof of cos(A − B): 5/5 · dot product: 3–4/5, so recap it in Task 3
+
 ## Needs revisit (twin problems still to do)
 - (none yet)
 
@@ -46,10 +51,11 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 - (none yet)
 
 ## Sources to cite (add as we go)
-- (none yet)
+- TO FIND: a reliable source on Hamilton's 1843 discovery (Brougham Bridge) and on Gibbs and Heaviside taking i, j, k for vector analysis
 
 ## AI-use log (for the acknowledgement)
 - Dec 6: Claude set up the task plan and progress file and checks my working. I attempt every task first.
 
 ## Session log
 - **Dec 6, session 1.** Goal: build the quaternion toolkit (Tasks 1–4) and start Step 4 (Task 5).
+  - Marina was confused by i² = j² = k² = ijk = −1 (vector i, j, k vs quaternion i, j, k). Explained it, and inserted Task 0 (complex numbers recap) before Task 1.
