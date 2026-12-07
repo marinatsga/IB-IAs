@@ -20,7 +20,7 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 
 | # | Task | Planned | Status | Date | What I can now explain |
 |---|------|---------|--------|------|------------------------|
-| 0 | Recap: why multiplying by e^(iθ) rotates by θ; what i, j, k mean in quaternions | Dec 6 | needs revisit | Dec 7 | Can explain why i² = j² does not mean i = j, and can name w and v in a quaternion |
+| 0 | Recap: why multiplying by e^(iθ) rotates by θ; what i, j, k mean in quaternions | Dec 6 | done (small fixes owed) | Dec 7 | Can show that multiplying √3 + i by i keeps the modulus (2), adds 90° to the argument, and gives a perpendicular arrow |
 | 1 | Multiplication table of i, j, k | Dec 6 | not started | | |
 | 2 | Non-commutativity: (1+i)(1+j) vs (1+j)(1+i) | Dec 6 | not started | | |
 | 3 | xy = −(x·y) + x×y for pure quaternions | Dec 6 | not started | | |
@@ -45,10 +45,12 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 - Cross product from components: 4/5 · proof of cos(A − B): 5/5 · dot product: 3–4/5, so recap it in Task 3
 
 ## Needs revisit (twin problems still to do)
-- Task 0: Claude worked z = 1 + i in full. Twin still to do: z = √3 + i multiplied by i (stretch: by e^(iπ/3)). C3 (values of i·j and i×j) also still to do.
+- Task 0: twin solved. Still owed: rewrite line (c3) with tan⁻¹ and a quadrant correction (tan⁻¹(−√3) = −π/3, not 2π/3), and answer the 3 check questions.
+- C3: **i** × **j** given as (0, 0, −1). Correct is (0, 0, 1) = **k**. Twin: compute **j** × **i** line by line.
 
 ## Reflection notes for Criterion D (add as we go)
 - In the plane, i is a 90° turn, but quaternion i is NOT a 90° rotation of 3D space (half angles, Task 12). Don't push the analogy too far.
+- A zero dot product shows that two arrows are perpendicular, but not which way the turn went (+90° or −90°). The change in argument gives the direction.
 - "Same distance from the origin, angle increased by θ" is the definition of a rotation in polar form. State it as a definition in the IA, not as something obvious.
 
 ## Sources to cite (add as we go)
@@ -61,3 +63,4 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 - **Dec 6, session 1.** Goal: build the quaternion toolkit (Tasks 1–4) and start Step 4 (Task 5).
   - Marina was confused by i² = j² = k² = ijk = −1 (vector i, j, k vs quaternion i, j, k). Explained it, and inserted Task 0 (complex numbers recap) before Task 1.
 - **Dec 7, session 2.** C1 and C2 correct. C3 named the operations but gave no values. Marina rightly flagged two steps in Task 0 that were asserted rather than justified, so Claude re-explained them with a reason for every line and worked z = 1 + i in full. From now on, every line in every proof gets a stated reason. We are about 1 day behind plan; re-plan after Task 1.
+- **Dec 7, session 3.** Task 0 twin marked. Notation slips: wrote tan for tan⁻¹ twice, used θ for an argument, wrote √3² without brackets. One wrong line: tan⁻¹(−√3) written as 2π/3 (needs a quadrant correction). Cross product sign error in C3. Next: fixes, then Task 1.
