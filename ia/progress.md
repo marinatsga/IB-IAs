@@ -15,6 +15,8 @@
 - Euler angles: α about z, β about y, γ about x; q = q_z q_y q_x (x is applied first)
 - Write cross products in **component form**, not as a 3×3 determinant (because of the no-matrices rule)
 
+**Full step list:** see `ia/workbook.md`. Every task is broken into numbered sub-steps there, tagged [MUST], [SHOULD] or [OPTIONAL].
+
 ## Task tracker
 Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (a twin problem is still to be solved)
 
@@ -58,9 +60,11 @@ Status: `not started` · `in progress` · `done` · `stuck` · `needs revisit` (
 
 ## AI-use log (for the acknowledgement)
 - Dec 6: Claude set up the task plan and progress file and checks my working. I attempt every task first.
+- Dec 13: Claude wrote ia/workbook.md, a step-by-step list of the calculations to do. It contains the method for each step, but not the worked solutions (only check targets).
 
 ## Session log
 - **Dec 6, session 1.** Goal: build the quaternion toolkit (Tasks 1–4) and start Step 4 (Task 5).
   - Marina was confused by i² = j² = k² = ijk = −1 (vector i, j, k vs quaternion i, j, k). Explained it, and inserted Task 0 (complex numbers recap) before Task 1.
 - **Dec 7, session 2.** C1 and C2 correct. C3 named the operations but gave no values. Marina rightly flagged two steps in Task 0 that were asserted rather than justified, so Claude re-explained them with a reason for every line and worked z = 1 + i in full. From now on, every line in every proof gets a stated reason. We are about 1 day behind plan; re-plan after Task 1.
 - **Dec 7, session 3.** Task 0 twin marked. Notation slips: wrote tan for tan⁻¹ twice, used θ for an argument, wrote √3² without brackets. One wrong line: tan⁻¹(−√3) written as 2π/3 (needs a quadrant correction). Cross product sign error in C3. Next: fixes, then Task 1.
+- **Dec 13, session 4.** Marina asked for every remaining step in full detail. Claude wrote ia/workbook.md (Sections 0–13) and checked the answer key with sympy and scipy (Step 4 at β = ±90°, Step 3 symbolic, Task 13 and its twin, Blender quaternion predictions). Flagged that the 14 Dec target is not realistic for the MUST tasks (~8 h) unless work has been done offline. Priority order is in workbook Section 1.
