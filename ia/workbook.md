@@ -33,9 +33,25 @@ Allowed reasons are: a definition, a rule R1 to R4, a result you proved earlier 
 
 ---
 
+## Where you are now (updated 13 Dec)
+Legend: ✅ done · 🔧 done but fixes owed · ⬜ not started
+
+| Task | What | Status |
+|---|---|---|
+| 0A | Meaning of i² = j² = k² = ijk = −1, check questions C1–C3 | ✅ C1, C2 · 🔧 C3 cross product (fix 0.2) |
+| 0B | Proof that multiplying by e^(iθ) rotates by θ | ✅ explained · ⬜ your write-up (0.5) |
+| 0C | Worked example z = 1 + i (Claude) | ✅ |
+| 0D | Your twin z = √3 + i | ✅ · 🔧 line c3 (fix 0.1) |
+| 0 | Check questions 2 and 3 | 🔧 owed (0.3, 0.4) |
+| 1–17 | Everything else | ⬜ |
+
+This workbook contains **everything from start to finish**: what you've done (with the marking), and every remaining step.
+
+---
+
 ## 1. Time reality check (read this first)
 
-Your target was all the maths finished by **14 December**. The work recorded so far covers Task 0 only. The **[MUST]** tasks below take about **8 hours** by hand. If you've done some of them since 7 December, send them now and I'll mark them. If not, this can't all be finished by tomorrow at a quality that earns a 7. Decide which of these applies (only you and Mr Jake know):
+Your target was all the maths finished by **14 December**. The work recorded so far covers Task 0 only (see "Where you are now"). The **[MUST]** tasks below take about **8 hours** by hand. If you've done some of them since 7 December, send them now and I'll mark them. If not, this can't all be finished by tomorrow at a quality that earns a 7. Decide which of these applies (only you and Mr Jake know):
 
 - **14 Dec is your own target** and the school deadline is later: carry on in the priority order below.
 - **14 Dec is a hard school deadline:** tell Mr Jake today what is done and what is left, using Section 13 as the list.
@@ -71,23 +87,76 @@ Write this as one page. It goes at the start of IA section 3, and every later sy
 
 ## 3. STEP 1: from complex numbers to quaternions
 
-### Task 0 (finish the fixes owed) [MUST, 15 min]
-**IA role:** section 2. This is the "2D rotation is easy" starting point that quaternions generalise. Criteria A and E.
+### Task 0: rotation in the plane, and what i, j, k mean [MUST]
+**IA role:** IA sections 2 and 3. Section 2 is the "2D rotation is easy" starting point that quaternions generalise, and section 3 opens with what quaternion i, j, k are. Criteria A and E.
 
-- **0.1** Rewrite line (c3) of your twin correctly: use tan⁻¹, start from the calculator value −π/3, state the quadrant of (−1, √3), and conclude φ′ = 2π/3.
-- **0.2** Compute **j** × **i** with the component formula (2.6), line by line. State how it relates to **i** × **j**, and what your earlier error was.
-- **0.3** Check question 2: predict (1 + i)·i² using rotation only, then compute it.
-- **0.4** Check question 3: why does |e^(iθ)| = 1 matter? What does multiplying by 2e^(iθ) do?
-- **0.5** Write the **general proof** for the IA in your own words, 5 lines:
-  1. z = re^(iφ)
-  2. e^(iθ) = cos θ + i sin θ has modulus 1 and argument θ
-  3. z e^(iθ) = re^(i(φ + θ)) (index law)
-  4. the definition of rotation in polar form
-  5. conclusion
-- **0.6** Put **one** worked example in the IA: your √3 + i twin, with the corrected (c3), an accurate Argand diagram and the right angle marked.
-- **0.7** Write 2–3 sentences on why 3D needs more. A 3D rotation needs an **axis** (a direction) as well as an angle. The complex numbers have only one imaginary unit, so they describe only one plane. So we need more imaginary units. Mention Hamilton (1843) and **cite a source**.
+**Status:** ✅ 0A, 0B, 0C and 0D done (6–7 Dec) · 🔧 fixes 0.1–0.4 owed · ⬜ write-up 0.5–0.7 to do
 
-**Reflection for the IA (D):** in the plane, i is a 90° turn, but you will find that quaternion i is *not* a 90° rotation of 3D space (Task 12). Write one sentence saying this analogy has a limit.
+#### 0A. What i² = j² = k² = ijk = −1 means ✅ (explained 6 Dec, your answers 7 Dec)
+This goes at the start of IA section 3, in your own words.
+
+1. The line is shorthand for **four** equations: i² = −1, j² = −1, k² = −1 and ijk = −1. It does **not** say i = j = k. Different things can share a property: 3² = (−3)² = 9, but 3 ≠ −3.
+2. In quaternions, i, j and k are **numbers**: three new imaginary units, each behaving like the complex i. A quaternion is q = w + xi + yj + zk with w, x, y, z real. In vectors, **i** is the arrow (1, 0, 0), and you can't square an arrow. Vectors only have the dot and cross products.
+3. **History (cite a source).** Hamilton invented quaternions in 1843 and carved i² = j² = k² = ijk = −1 into Brougham Bridge in Dublin. Gibbs and Heaviside later took the part xi + yj + zk as a "vector" and kept the letters.
+4. **The two meanings fit together** (proved in Task 3): for pure quaternions, **xy** = −(**x**·**y**) + **x** × **y**. With **x** = **y** = i: **i**·**i** = 1 and **i** × **i** = **0**, so ii = −1 + 0 = −1.
+
+**Your answers:**
+- **C1.** "No, because 3² = (−3)² but 3 ≠ −3." ✓
+- **C2.** "3 is the real part, −2i + 5j + k is the vector part." ✓ In the IA, write it as w = 3, **v** = −2i + 5j + k.
+- **C3.** "Dot product = 0, cross product = (0, 0, −1)."
+  - **i**·**j** = 0 ✓
+  - **i** × **j** = (0, 0, −1) ✗. The correct working is (0·0 − 0·1, 0·0 − 1·0, 1·1 − 0·0) = (0, 0, 1) = **k**. Right-hand rule: x curled into y gives +z. **Fix owed: 0.2.**
+
+#### 0B. Why multiplying by e^(iθ) rotates the plane ✅ (explained 6–7 Dec)
+This is the proof for IA section 2. Every line has its reason in brackets.
+
+1. Any complex number can be written z = re^(iφ), with r = |z| and φ = arg z. *(Modulus-argument form, exponential notation.)*
+2. e^(iθ) = cos θ + i sin θ. Its modulus is √(cos²θ + sin²θ) = 1 and its argument is θ. *(Euler's formula; Pythagorean identity.)*
+3. z·e^(iθ) = re^(iφ)·e^(iθ) = re^(i(φ + θ)). *(Index law eᵃeᵇ = eᵃ⁺ᵇ.)*
+4. A point P is fixed exactly by its distance r from O and its angle φ from the positive x-axis. *(Polar coordinates.)*
+5. Rotating P anticlockwise by θ about O swings P round a circle centred at O, like a clock hand. The length stays r and the angle becomes φ + θ. *(This is the **definition** of rotation, written in polar form. It isn't deduced from anything.)*
+6. By lines 3 and 5, multiplying by e^(iθ) keeps r and changes φ to φ + θ. So it is a rotation by θ, and this holds for **every** z, so the whole plane rotates.
+7. θ = 90°: e^(iπ/2) = cos 90° + i sin 90° = i. *(cos 90° = 0, sin 90° = 1.)* So **multiplying by i is a quarter turn.**
+8. Check: 2·i = 2i, so (2, 0) moves to (0, 2), which is +90°. Then 2i·i = 2i² = −2, so (0, 2) moves to (−2, 0), another +90°.
+9. i² = −1 means two quarter turns make a half turn, which sends every z to −z. This is the geometric meaning of "a number that squares to −1".
+
+#### 0C. Worked example (done by Claude, 7 Dec): z = 1 + i ✅
+*Not for the IA. Your own twin (0D) goes in the IA instead.*
+
+- (a) The point is (1, 1). r = √(1² + 1²) = √2. It's in the first quadrant, and tan φ = 1, so φ = π/4. So z = √2 e^(iπ/4).
+- (b) (1 + i)·i = i + i² = i − 1 = −1 + i. *(Expanding the brackets; i² = −1.)*
+- (c) The point is (−1, 1). Modulus √2, which is unchanged ✓. It's in the second quadrant, with reference angle 45°, so φ′ = 180° − 45° = 135°. The angle went up by +90° ✓. Dot product check: (1, 1)·(−1, 1) = 0, so the arrows are perpendicular ✓.
+
+#### 0D. Your twin: z = √3 + i, multiplied by i ✅ (marked 7 Dec)
+Your working, with the marking:
+
+| Line | Your working | Mark |
+|---|---|---|
+| a1 | z = √3 + i → (√3, 1) | ✓ |
+| a2 | r = √(√3² + 1²) = 2 | ✓ Write (√3)² with brackets (Criterion B) |
+| a3 | φ = tan(1/√3) = π/6 = 30° | ✗ Notation: must be **tan⁻¹**. Also state "first quadrant". |
+| b1 | z × i = i√3 + i² = i√3 − 1 = −1 + i√3 | ✓ Add the expansion line (√3 + i)·i = √3·i + i·i first |
+| c1 | (−1, √3) | ✓ |
+| c2 | r = √((−1)² + √3²) = 2 | ✓ Same modulus (bracket fix as in a2) |
+| c3 | θ = tan(√3/−1) = tan(−√3) = 2π/3 = 120 | ✗ tan⁻¹ needed; **tan⁻¹(−√3) = −π/3, not 2π/3** (quadrant correction missing); use φ′ not θ (θ is the rotation angle); add the degree sign. **Fix owed: 0.1** |
+| c4 | 120° − 30° = 90° | ✓ |
+| c5 | (√3, 1)·(−1, √3) = −√3 + √3 = 0 ∴ 90° | ✓ The calculation is right. But it shows the arrows are **perpendicular**, not which direction (±90°), and it checks one example rather than proving anything. Say "check", not "proof". |
+| sketch | Argand diagram with both points | Draw (−1, √3) at 120°, i.e. steeper. Mark the right angle and label both moduli 2 |
+
+#### Still to do for Task 0
+- **0.1** 🔧 Rewrite line c3 correctly: use tan⁻¹, start from the calculator value −π/3, state the quadrant of (−1, √3), and conclude φ′ = 2π/3. (This also answers check question 1: why do we need the quadrant?)
+- **0.2** 🔧 Compute **j** × **i** with the component formula (2.6), line by line. State how it relates to **i** × **j**, and what your earlier error was.
+- **0.3** 🔧 Check question 2: predict (1 + i)·i² using rotation only, then compute it.
+- **0.4** 🔧 Check question 3: why does |e^(iθ)| = 1 matter? What does multiplying by 2e^(iθ) do to z?
+- **0.5** ⬜ Write 0B in your own words for IA section 2 (you may shorten lines 4–5 to one line, but keep "definition of rotation").
+- **0.6** ⬜ Put your 0D twin in the IA with all fixes applied, plus an accurate Argand diagram.
+- **0.7** ⬜ Write 2–3 sentences on why 3D needs more. A 3D rotation needs an **axis** (a direction) as well as an angle. The complex numbers have only one imaginary unit, so they describe only one plane. So we need more imaginary units. Mention Hamilton (1843) and **cite a source**.
+- **0.8 [OPTIONAL stretch]** Multiply √3 + i by e^(iπ/3) = ½ + (√3/2)i. Predict the modulus and argument first, then expand to check.
+
+**Reflection for the IA (D):**
+- In the plane, i is a 90° turn, but quaternion i is *not* a 90° rotation of 3D space (Task 12). Write one sentence saying this analogy has a limit.
+- A zero dot product shows two arrows are perpendicular but not the direction of the turn; the change in argument gives the direction.
+- "Same distance, angle + θ" is the *definition* of rotation, not a deduction.
 
 ### Task 1: the multiplication table [MUST, 20 min]
 **IA role:** section 3. Every later calculation uses this table. Deriving it, rather than quoting it, is a Criterion E point.
@@ -368,7 +437,8 @@ Only if everything above is done. Compare interpolating from (0°, 0°, 0°) to 
 
 ## 13. Definition of done (final checklist for 14 Dec, or your real deadline)
 - [ ] Notation page (Section 2)
-- [ ] Task 0 fixes and the general proof (Step 1)
+- [x] Task 0: i, j, k meaning (0A), rotation proof explained (0B), twin solved (0D)
+- [ ] Task 0 fixes 0.1–0.4 and write-up 0.5–0.7 (Step 1)
 - [ ] Tasks 1, 3, 4 written with a reason on every line
 - [ ] Task 2 and the book test photos
 - [ ] Tasks 5, 6, 7A–C, 7F: the Step 4 result, both signs
